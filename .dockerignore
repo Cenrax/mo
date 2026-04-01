@@ -1,0 +1,31 @@
+# Git
+.git
+.github
+.gitignore
+
+# Build artifacts
+mo
+*.exe
+coverage.out
+
+# Documentation
+*.md
+!README.md
+images/
+
+# Test data
+testdata/
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Node modules (will be installed in container)
+internal/frontend/node_modules
+internal/frontend/coverage
+internal/frontend/dist
+
+# Static dist (will be built in container)
+internal/static/dist

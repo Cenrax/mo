@@ -252,6 +252,20 @@ Requires Go and [pnpm](https://pnpm.io/).
 $ make build
 ```
 
+## Deploy to Railway
+
+You can deploy `mo` to [Railway](https://railway.app/) as a hosted markdown viewer.
+
+1. **Create a new project** on Railway and connect your GitHub repository
+2. Railway will automatically detect the `Dockerfile` and `railway.toml`
+3. Deploy the service
+
+The deployed instance runs with `--dangerously-allow-remote-access` enabled, allowing access from any network. By default, it serves files from `/data` inside the container.
+
+**To add markdown files**, you can:
+- Mount a volume to `/data` and upload files
+- Fork the repo and add your markdown files to a `data/` directory, then update the Dockerfile CMD
+
 ## References
 
 - [yusukebe/gh-markdown-preview](https://github.com/yusukebe/gh-markdown-preview): GitHub CLI extension to preview Markdown looks like GitHub.
