@@ -4,7 +4,7 @@ import { buildTree, type TreeNode } from "../utils/buildTree";
 import { FileContextMenu } from "./FileContextMenu";
 import { FileIcon } from "./FileIcon";
 
-const COLLAPSED_STORAGE_KEY = "mo-sidebar-tree-collapsed";
+const COLLAPSED_STORAGE_KEY = "mark-sidebar-tree-collapsed";
 
 function getInitialCollapsed(group: string): Set<string> {
   try {

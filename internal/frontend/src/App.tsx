@@ -22,10 +22,10 @@ import { fetchGroups, fetchSearchResults, removeFile, reorderFiles } from "./hoo
 import { allFileIds, parseGroupFromPath, parseFileIdFromSearch, groupToPath } from "./utils/groups";
 import { isMarkdownFile } from "./utils/filetype";
 
-const VIEWMODE_STORAGE_KEY = "mo-sidebar-viewmode";
-const WIDTH_STORAGE_KEY = "mo-layout-width";
-const SHOW_TITLE_STORAGE_KEY = "mo-sidebar-show-title";
-export const TOC_OPEN_STORAGE_KEY = "mo-toc-open";
+const VIEWMODE_STORAGE_KEY = "mark-sidebar-viewmode";
+const WIDTH_STORAGE_KEY = "mark-layout-width";
+const SHOW_TITLE_STORAGE_KEY = "mark-sidebar-show-title";
+export const TOC_OPEN_STORAGE_KEY = "mark-toc-open";
 
 export function getInitialTocOpenMap(): Record<string, boolean> {
   try {
