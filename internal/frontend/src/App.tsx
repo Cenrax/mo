@@ -43,10 +43,10 @@ export function getInitialTocOpenMap(): Record<string, boolean> {
 }
 
 export function formatTitle(fileEntry: Pick<FileEntry, "name" | "title"> | undefined): string {
-  if (fileEntry == undefined) return "mo";
+  if (fileEntry == undefined) return "Mark";
   const { name, title } = fileEntry;
   const fullTitle = title === undefined ? name : `${title} - ${name}`;
-  return `${fullTitle} | mo`;
+  return `${fullTitle} | Mark`;
 }
 
 export function isTocOpenForFile(
