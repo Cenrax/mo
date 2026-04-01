@@ -16,9 +16,6 @@
     "fmt:check": "oxfmt -c .oxfmtrc.json --check src/"
   },
   "pnpm": {
-    "executionEnv": {
-      "nodeVersion": "22.16.0"
-    },
     "onlyBuiltDependencies": [
       "esbuild"
     ]
