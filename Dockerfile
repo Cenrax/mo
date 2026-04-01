@@ -56,5 +56,5 @@ RUN echo '# Welcome to Mark\n\nYour markdown viewer is running!\n\n## How to use
 
 EXPOSE 6275
 
-# Run with remote access enabled and foreground mode
-ENTRYPOINT ["/app/mo", "--foreground", "--dangerously-allow-remote-access", "-p", "6275", "/data"]
+# Run with remote access enabled, bind to 0.0.0.0 for container access, foreground mode
+ENTRYPOINT ["/app/mo", "--foreground", "--dangerously-allow-remote-access", "-b", "0.0.0.0", "-p", "6275", "/data"]
