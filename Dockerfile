@@ -50,12 +50,11 @@ WORKDIR /app
 # Copy binary from builder
 COPY --from=go-builder /app/mo /app/mo
 
-# Create a directory for markdown files
+# Create a directory for markdown files with a sample README
 RUN mkdir -p /data
+RUN echo '# Welcome to Mark\n\nYour markdown viewer is running!\n\n## How to use\n\nAdd markdown files to view them here.' > /data/README.md
 
 EXPOSE 6275
 
 # Run with remote access enabled and foreground mode
-# Users can mount markdown files to /data
-ENTRYPOINT ["/app/mo", "--foreground", "--dangerously-allow-remote-access", "-p", "6275"]
-CMD ["/data"]
+ENTRYPOINT ["/app/mo", "--foreground", "--dangerously-allow-remote-access", "-p", "6275", "/data"]
